@@ -1,6 +1,6 @@
 FROM alpine:3.23 AS runner-downloader
 
-ARG RUNNER_VERSION=2.331.0
+ARG RUNNER_VERSION=2.332.0
 ARG TARGETARCH
 
 RUN apk add --no-cache curl tar
